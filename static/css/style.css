@@ -1,0 +1,177 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+
+textarea {
+    width: 70%;
+    height: 140px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    outline: none;
+    resize: none;
+
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-size: 16px;
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* عند التركيز */
+textarea:focus {
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+    transform: scale(1.02);
+}
+
+/* hover */
+textarea:hover {
+    border: 2px solid rgba(56, 189, 248, 0.5);
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+/* HEADER */
+.header h1 {
+    font-size: 40px;
+    animation: fadeDown 1s ease;
+}
+
+.header p {
+    opacity: 0.7;
+}
+
+/* CARD */
+.card {
+    margin-top: 40px;
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+input {
+    width: 70%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 15px 25px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: scale(1.1);
+}
+
+/* OUTPUT */
+#output {
+    margin-top: 20px;
+    text-align: right;
+    white-space: pre-line;
+}
+
+/* TEAM */
+.team {
+    margin-top: 80px;
+}
+
+.team h2 {
+    font-size: 30px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.member {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 20px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+}
+
+.member:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+}
+
+.member h3 {
+    margin: 10px 0 5px;
+}
+
+.member p {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.member a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.member a:hover {
+    color: #0ea5e9;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 60px;
+    opacity: 0.7;
+}
+
+/* ANIMATION */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
